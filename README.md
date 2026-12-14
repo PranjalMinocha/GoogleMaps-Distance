@@ -1,4 +1,4 @@
-# Nearfield — GoogleMaps-Distance
+# GoogleMaps-Distance — Map Distance Detection
 
 **[Explore the live demo](https://nearfield-map-lab.vercel.app/)**
 
