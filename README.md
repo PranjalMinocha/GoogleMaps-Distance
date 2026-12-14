@@ -1,5 +1,7 @@
 # Nearfield — GoogleMaps-Distance
 
+**[Explore the live demo](https://nearfield-map-lab.vercel.app/)**
+
 An interactive browser adaptation of the original map-image computer vision project. Place an anchor and find the nearest detected road or building, with a visible distance line and explainable segmentation overlays.
 
 ## Features
